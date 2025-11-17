@@ -1,4 +1,1 @@
-NHÓM 8 
-LƯU THỊ KIM NGÂN 
-VÕ ĐOÀN TRỌNG PHÚ
-TRẦN VŨ PHƯƠNG THÙY
+
